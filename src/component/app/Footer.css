@@ -1,0 +1,7 @@
+.Footer {
+  grid-area: footer;
+  padding: 2rem 0;
+  margin-top: 2rem;
+  border-top: var(--border-width) var(--border-color) solid;
+  background-color: var(--bg-1);
+}
