@@ -1,6 +1,7 @@
 import { Header } from '../../component/app/Header'
 import { Footer } from '../../component/app/Footer'
 import { Container } from '../../component/container/Container'
+import { t } from '../../lib/translation'
 import './Home.css'
 
 export function Home() {
@@ -8,10 +9,10 @@ export function Home() {
     <Header />
     <main className='Home'>
       <Container>
-        <h1>Bem vindo ao Cofre</h1>
-        <p className='mb-1'>Cofre é um aplicativo para android onde você pode guardar senhas de aplicativos e sites de forma segura e descomplicada.</p>
-        <img className='banner' src='/cofre/banner1.png' alt='banner 1' sizes='1280x720' />
-        <img className='banner' src='/cofre/banner2.png' alt='banner 2' sizes='1280x720' />
+        <h1>{t('welcome_to_cofre')}</h1>
+        <p className='mb-1'>{t('welcome_to_cofre_desc')}</p>
+        <img className='banner' src='/cofre/assets/banner1.png' alt='banner 1' sizes='1280x720' max-height={720} />
+        <img className='banner' src='/cofre/assets/banner2.png' alt='banner 2' sizes='1280x720' max-height={720} />
       </Container>
     </main>
     <Footer />

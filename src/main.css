@@ -20,11 +20,6 @@
   --line-height: 1.4;
   --root-width: 80rem;
   --top: 0rem;
-
-  body.touch {
-    --top: 3rem;
-    --bottom: 3rem;
-  }
 }
 
 #root {
@@ -50,9 +45,22 @@ a {
   &:hover:visited {
     color: var(--color-6);
   }
-
   &:visited {
     color: inherit;
+  }
+
+  &[href^="#"]::after {
+    content: '#';
+    padding-left: 0.3rem;
+    font-style: italic;
+    color: color-mix(in srgb, transparent, var(--color-0) 40%);
+  }
+
+  &[href^="http"]::after {
+    content: '🌐';
+    padding-left: 0.3rem;
+    filter: grayscale(100%);
+    font-size: 0.8rem;
   }
 }
 

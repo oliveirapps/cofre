@@ -13,6 +13,13 @@
   <link rel="icon" type="image/svg+xml" sizes="512x512" href="/cofre/icon.svg" />
   <link rel="apple-touch-icon" sizes="128x128" href="/cofre/icon.svg" />
   <link rel="manifest" href="/cofre/manifest.json" />
+
+  <script type="module" vite-ignore>
+    (() => {
+      const { host: h, pathname: pn } = window.location
+      if (pn.replace(/\/+$/, '') === '/cofre') window.location.assign('/cofre/home')
+    })();
+  </script>
 </head>
 
 <body>

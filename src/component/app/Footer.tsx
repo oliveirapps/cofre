@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import { Container } from '../container/Container'
+import { t } from '../../lib/translation'
 import './Footer.css'
 
 export function Footer() {
@@ -8,10 +9,10 @@ export function Footer() {
       <Container>
         <ul>
           <li className='mb-1'>
-            <Link to="/cofre/home">Home</Link>
+            <Link to="/cofre/home">{t('home')}</Link>
           </li>
           <li className='mb-1'>
-            <Link to="/cofre/privacy">Políticas de privacidade</Link>
+            <Link to="/cofre/privacy">{t('privacy_policies')}</Link>
           </li>
         </ul>
       </Container>

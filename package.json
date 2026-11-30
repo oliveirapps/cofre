@@ -1,11 +1,14 @@
 {
   "name": "client",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
     "build": "tsc -b && vite build",
+    "postbuild": "./scripts/postbuild.sh",
+    "deploy": "npm run build",
+    "postdeploy": "./scripts/deploy.sh",
+    "dev": "vite",
     "lint": "eslint .",
     "preview": "vite preview"
   },
