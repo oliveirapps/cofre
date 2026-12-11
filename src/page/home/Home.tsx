@@ -10,7 +10,7 @@ export function Home() {
     <main className='Home'>
       <Container>
         <h1>{t('welcome_to_cofre')}</h1>
-        <p className='mb-1'>{t('welcome_to_cofre_desc')}</p>
+        <p className='mb-1'>{t('about_cofre_desc')}</p>
         <img className='banner' src='/cofre/assets/banner1.png' alt='banner 1' sizes='1280x720' max-height={720} />
         <img className='banner' src='/cofre/assets/banner2.png' alt='banner 2' sizes='1280x720' max-height={720} />
       </Container>

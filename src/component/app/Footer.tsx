@@ -12,7 +12,7 @@ export function Footer() {
             <Link to="/cofre/home">{t('home')}</Link>
           </li>
           <li className='mb-1'>
-            <Link to="/cofre/privacy">{t('privacy_policies')}</Link>
+            <Link to="/cofre/privacy">{t('privacy_policy')}</Link>
           </li>
         </ul>
       </Container>

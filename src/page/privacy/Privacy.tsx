@@ -9,12 +9,12 @@ export function Privacy() {
     <Header />
     <main>
       <Container>
-        <h1>{t('privacy_policies')} {t('and')} {t('terms_of_use')}</h1>
+        <h1>{t('privacy_policy')} {t('and')} {t('terms_of_use')}</h1>
         <section>
           <h2 id="data_collection"><a href="#data_collection">{t('data_collection')}</a></h2>
           <p>{t('data_collection_0')}</p>
           <p>
-            {t('data_collection_1')} <abbr title="Personal Identification Number">PIN</abbr> {t('data_collection_2')}
+            {t('data_collection_1')} {t('data_collection_2')}
           </p>
           <p>{t('data_collection_3')}</p>
         </section>
@@ -28,9 +28,9 @@ export function Privacy() {
           <p>{t('cryptography_0')}</p>
           <p>{t('cryptography_1')}</p>
           <ul>
-            <li>- <a href="https://en.wikipedia.org/wiki/Authenticated_encryption" rel='nofollow'>Authenticated encryption</a></li>
-            <li>- <a href="https://en.wikipedia.org/wiki/Argon2" rel='nofollow'>Argon2</a></li>
-            <li>- <a href="https://github.com/BLAKE3-team/BLAKE3-specs/blob/master/blake3.pdf" rel='nofollow'>Blake3</a></li>
+            <li>- <a href="https://en.wikipedia.org/wiki/Authenticated_encryption" target="_blank" rel="noreferrer noopener">Authenticated encryption</a></li>
+            <li>- <a href="https://en.wikipedia.org/wiki/Argon2" target="_blank" rel="noreferrer noopener">Argon2</a></li>
+            <li>- <a href="https://github.com/BLAKE3-team/BLAKE3-specs/blob/master/blake3.pdf" target="_blank" rel="noreferrer noopener">Blake3</a></li>
           </ul>
         </section>
         <section>
